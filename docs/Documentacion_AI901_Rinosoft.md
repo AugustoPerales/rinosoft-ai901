@@ -5,6 +5,8 @@ Autor: Jorge Augusto Perales Soberanes.
 Versión de la documentación: 1.0, 5 de noviembre de 2026.  
 Entrega: viernes 6 de noviembre de 2026, 23:45, hora del centro de México (UTC-6).
 
+> **Actualización del 27 de diciembre de 2026:** el despliegue de Azure fue retirado después de concluir el curso. El acceso y las pruebas descritos a continuación corresponden a la versión histórica. [Ver evidencia PDF](Evidencias_funcionamiento_Rinosoft_AI901.pdf) y [registro de la retirada](Cierre_recursos_Azure.md).
+
 ## Acceso y prueba rápida
 
 **Aplicación funcional: [Abrir Rinosoft](https://rinosoft-augusto-ai901.azurewebsites.net/).** No requiere cuenta del curso, acceso al portal de Azure ni instalación local.

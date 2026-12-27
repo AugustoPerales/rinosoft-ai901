@@ -2,7 +2,11 @@
 
 Proyecto integrador **AI-901**, opción B: implementación en Azure del proyecto de la fase 1. Autor: **Jorge Augusto Perales Soberanes**.
 
-**[Abrir la aplicación en Azure](https://rinosoft-augusto-ai901.azurewebsites.net/)** · [Documentación del proyecto](docs/Documentacion_AI901_Rinosoft.md) · [Resultados de pruebas](docs/Pruebas_app_Azure_Rinosoft.md)
+> **Estado del despliegue - 27 de diciembre de 2026:** los recursos de Azure se retiraron a solicitud del autor, después de finalizar el curso. El enlace de la aplicación ya no está operativo. La explicación y las pruebas que siguen documentan la versión utilizada durante el curso.
+>
+> El código, la documentación y las capturas permanecen disponibles. [Consultar evidencia PDF de los seis apartados](docs/Evidencias_funcionamiento_Rinosoft_AI901.pdf) · [Registro de la retirada](docs/Cierre_recursos_Azure.md).
+
+**[URL histórica del despliegue retirado](https://rinosoft-augusto-ai901.azurewebsites.net/)** · [Documentación del proyecto](docs/Documentacion_AI901_Rinosoft.md) · [Resultados de pruebas](docs/Pruebas_app_Azure_Rinosoft.md)
 
 La incorporación de inteligencia artificial a una organización requiere considerar la calidad de su información y la forma en que las personas revisarán los resultados. El caso Rinosoft, desarrollado en la fase 1, plantea una operación administrativa con información principalmente en papel y un uso básico de herramientas de Office. Ante esa situación, este proyecto propone una adopción gradual: organizar el contexto disponible, apoyar tareas de bajo riesgo y conservar la revisión humana antes de utilizar cada salida. El propósito del prototipo es demostrar ese flujo mediante una aplicación funcional que el docente pueda abrir, probar y contrastar con la evidencia presentada.
 
